@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Mini Battle Royale</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="hud">
+  <div class="pill">❤️ <span id="health">100</span></div>
+  <div class="pill">👥 <span id="count">1</span></div>
+  <div class="pill" id="status">Connecting...</div>
+</div>
+<div id="help">WASD / arrow keys or joystick to move. Tap FIRE near a player.</div>
+<div id="joystick"><div id="stick"></div></div>
+<button id="fire">FIRE</button>
+<div id="message" class="hidden"><h1>ELIMINATED</h1><button onclick="location.reload()">REJOIN</button></div>
+<script src="/socket.io/socket.io.js"></script>
+<script type="module" src="game.js"></script>
+</body>
+</html>
